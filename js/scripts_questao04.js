@@ -19,5 +19,12 @@ formDados.addEventListener('submit', evt => {
 
     let media = (nota1 + nota2 + nota3) / 3
 
-    divResultado.innerHTML = `${nome} tem a média de ${media}`
+
+    if(media >= 6){
+        divResultado.innerHTML = `${nome} tem a média de ${media} e está Aprovado`
+    }else{
+        divResultado.innerHTML = `${nome} tem a média de ${media} e está Reprovado`
+    }
+
+    
 })
